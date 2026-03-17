@@ -25,3 +25,7 @@ GitHub дээрх шинэ өөрчлөлтийг pull хийх процессы
 - Git Bash
 - GitHub account
 - Интернэт холболт
+
+## Branch дээр хийсэн өөрчлөлт
+
+Энэ хэсгийг Feature-readme  branch дээр нэмсэн.
